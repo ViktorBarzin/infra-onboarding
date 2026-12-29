@@ -1,10 +1,12 @@
 name: Build and Deploy
 
 on:
+  push:
+    branches: [master]
   workflow_dispatch:
     inputs:
       runner:
-        description: Runner label. Woodpecker's ci-route sets it (infra ci/route).
+        description: Runner label for a manual run.
         type: string
         default: ubuntu-latest
 
